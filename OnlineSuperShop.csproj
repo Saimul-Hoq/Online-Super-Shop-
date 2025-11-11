@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{06D34E04-6575-41A9-B82A-752D94EAA5B8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>OnlineSuperShop</RootNamespace>
+    <AssemblyName>OnlineSuperShop</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controllers\AccountController.cs" />
+    <Compile Include="Controllers\AdminController.cs" />
+    <Compile Include="Controllers\BidController.cs" />
+    <Compile Include="Controllers\CartController.cs" />
+    <Compile Include="Controllers\CustomerController.cs" />
+    <Compile Include="Controllers\DemandController.cs" />
+    <Compile Include="Controllers\LoginController.cs" />
+    <Compile Include="Controllers\ManagerController.cs" />
+    <Compile Include="Controllers\OrderController.cs" />
+    <Compile Include="Controllers\ProductController.cs" />
+    <Compile Include="Controllers\SupplierController.cs" />
+    <Compile Include="Models\Account.cs" />
+    <Compile Include="Models\Accounts.cs" />
+    <Compile Include="Models\Admin.cs" />
+    <Compile Include="Models\Admins.cs" />
+    <Compile Include="Models\Bid.cs" />
+    <Compile Include="Models\Bids.cs" />
+    <Compile Include="Models\Carts.cs" />
+    <Compile Include="Models\Customer.cs" />
+    <Compile Include="Models\Customers.cs" />
+    <Compile Include="Models\Demand.cs" />
+    <Compile Include="Models\Demands.cs" />
+    <Compile Include="Models\IAdmins.cs" />
+    <Compile Include="Models\IBids.cs" />
+    <Compile Include="Models\ICustomers.cs" />
+    <Compile Include="Models\IDemands.cs" />
+    <Compile Include="Models\ILogins.cs" />
+    <Compile Include="Models\IManagers.cs" />
+    <Compile Include="Models\IOrders.cs" />
+    <Compile Include="Models\IProducts.cs" />
+    <Compile Include="Models\ISuppliers.cs" />
+    <Compile Include="Models\Login.cs" />
+    <Compile Include="Models\Logins.cs" />
+    <Compile Include="Models\Manager.cs" />
+    <Compile Include="Models\Managers.cs" />
+    <Compile Include="Models\Methods.cs" />
+    <Compile Include="Models\Order.cs" />
+    <Compile Include="Models\Orders.cs" />
+    <Compile Include="Models\Product.cs" />
+    <Compile Include="Models\Products.cs" />
+    <Compile Include="Models\SqlDataAccess.cs" />
+    <Compile Include="Models\Supplier.cs" />
+    <Compile Include="Models\Suppliers.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\AccountView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AccountView.Designer.cs">
+      <DependentUpon>AccountView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AddAdminView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AddAdminView.Designer.cs">
+      <DependentUpon>AddAdminView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AddManagerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AddManagerView.Designer.cs">
+      <DependentUpon>AddManagerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AddProductView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AddProductView.Designer.cs">
+      <DependentUpon>AddProductView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AdminView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AdminView.Designer.cs">
+      <DependentUpon>AdminView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\AllOrderView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AllOrderView.Designer.cs">
+      <DependentUpon>AllOrderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CartView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\CartView.Designer.cs">
+      <DependentUpon>CartView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CustomerList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\CustomerList.Designer.cs">
+      <DependentUpon>CustomerList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CustomerProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\CustomerProfile.Designer.cs">
+      <DependentUpon>CustomerProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DemandProductView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\DemandProductView.Designer.cs">
+      <DependentUpon>DemandProductView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\DetailedOrderView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\DetailedOrderView.Designer.cs">
+      <DependentUpon>DetailedOrderView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\EditCustomerInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\EditCustomerInfo.Designer.cs">
+      <DependentUpon>EditCustomerInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\EditManagerInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\EditManagerInfo.Designer.cs">
+      <DependentUpon>EditManagerInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\EditSupplierView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\EditSupplierView.Designer.cs">
+      <DependentUpon>EditSupplierView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LoginView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LoginView.Designer.cs">
+      <DependentUpon>LoginView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManagerList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManagerList.Designer.cs">
+      <DependentUpon>ManagerList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManagerProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManagerProfile.Designer.cs">
+      <DependentUpon>ManagerProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManagerPurchaseHistoryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManagerPurchaseHistoryView.Designer.cs">
+      <DependentUpon>ManagerPurchaseHistoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManagerSellHistoryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManagerSellHistoryView.Designer.cs">
+      <DependentUpon>ManagerSellHistoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManagerView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManagerView.Designer.cs">
+      <DependentUpon>ManagerView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ProductView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ProductView.Designer.cs">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\RegisterView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\RegisterView.Designer.cs">
+      <DependentUpon>RegisterView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SupplierAcceptedBidView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\SupplierAcceptedBidView.Designer.cs">
+      <DependentUpon>SupplierAcceptedBidView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SupplierProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\SupplierProfile.Designer.cs">
+      <DependentUpon>SupplierProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SupplierRejectedBidView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\SupplierRejectedBidView.Designer.cs">
+      <DependentUpon>SupplierRejectedBidView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SupplierView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\SupplierView.Designer.cs">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Views\AccountView.resx">
+      <DependentUpon>AccountView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\AddAdminView.resx">
+      <DependentUpon>AddAdminView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\AddManagerView.resx">
+      <DependentUpon>AddManagerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\AddProductView.resx">
+      <DependentUpon>AddProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\AdminView.resx">
+      <DependentUpon>AdminView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\AllOrderView.resx">
+      <DependentUpon>AllOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\CartView.resx">
+      <DependentUpon>CartView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\CustomerList.resx">
+      <DependentUpon>CustomerList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\CustomerProfile.resx">
+      <DependentUpon>CustomerProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\DemandProductView.resx">
+      <DependentUpon>DemandProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\DetailedOrderView.resx">
+      <DependentUpon>DetailedOrderView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\EditCustomerInfo.resx">
+      <DependentUpon>EditCustomerInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\EditManagerInfo.resx">
+      <DependentUpon>EditManagerInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\EditSupplierView.resx">
+      <DependentUpon>EditSupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\LoginView.resx">
+      <DependentUpon>LoginView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManagerList.resx">
+      <DependentUpon>ManagerList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManagerProfile.resx">
+      <DependentUpon>ManagerProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManagerPurchaseHistoryView.resx">
+      <DependentUpon>ManagerPurchaseHistoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManagerSellHistoryView.resx">
+      <DependentUpon>ManagerSellHistoryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManagerView.resx">
+      <DependentUpon>ManagerView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ProductView.resx">
+      <DependentUpon>ProductView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\RegisterView.resx">
+      <DependentUpon>RegisterView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SupplierAcceptedBidView.resx">
+      <DependentUpon>SupplierAcceptedBidView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SupplierProfile.resx">
+      <DependentUpon>SupplierProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SupplierRejectedBidView.resx">
+      <DependentUpon>SupplierRejectedBidView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SupplierView.resx">
+      <DependentUpon>SupplierView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
